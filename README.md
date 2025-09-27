@@ -1,5 +1,54 @@
 # ProductStoremy
 
+یک پروژه Angular برای نمایش سایت رستوران با ساختار ماژولار و کامپوننتی.
+
+## ساختار پروژه
+
+- **src/app/shared/interface/**: اینترفیس‌های TypeScript برای مدل داده‌ها
+- **src/app/shared/component/**: کامپوننت‌های اشتراکی (مثل hero, about, blog و ...)
+- **src/app/layout/**: اجزای لایه‌بندی (header, footer)
+- **public/**: تصاویر، فونت‌ها و فایل‌های استاتیک
+
+## شروع سریع
+
+1. نصب وابستگی‌ها:
+   ```powershell
+   npm install
+   ```
+2. اجرای پروژه:
+   ```powershell
+   npm start
+   ```
+3. پروژه روی آدرس `http://localhost:4200` اجرا خواهد شد.
+
+## نکات توسعه
+- برای افزودن اینترفیس جدید، فایل را در مسیر `src/app/shared/interface/` قرار دهید.
+- برای افزودن کامپوننت جدید، از Angular CLI استفاده کنید و در مسیر مناسب قرار دهید.
+- تصاویر و فایل‌های استاتیک را در پوشه `public/` قرار دهید.
+
+## دستورات متداول
+- اجرای تست‌ها:
+  ```powershell
+  npm test
+  ```
+- بیلد پروژه:
+  ```powershell
+  npm run build
+  ```
+
+## وابستگی‌های اصلی
+- Angular
+- Bootstrap
+- FontAwesome
+
+---
+
+هرگونه سوال یا مشکل را می‌توانید در Issues پروژه مطرح کنید.
+
+---
+
+# راهنمای اصلی Angular (انگلیسی)
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.20.
 
 ## Development server

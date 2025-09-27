@@ -1,0 +1,312 @@
+ <div class="container-fluid menu py-5 px-0">
+        <div class="mb-5 text-center wow fadeIn" [attr.data-wow-delay]="menuHeader.delay" style="max-width: 700px; margin: auto;">
+            <h5 class="section-title text-warning">{{menuHeader.lable}}</h5>
+            <h1 class="display-3 mb-0">{{menuHeader.title}}</h1>
+        </div>
+
+
+        <div class="tab-class text-center">
+
+            <ul class="nav nav-pills d-inline-flex justify-content-center bg-dark text-uppercase rounded-pill mb-5 wow fadeIn" data-wow-delay="0.2s">
+                @for(item of menuUl; track item){
+                    @if (item.title === 'Breakfast') {
+
+                        <li class="nav-item">
+                            <a class="nav-link rounded-pill text-white active bg-warning" data-bs-toggle="pill" href="#tab-1">{{item.title}}</a>
+                        </li>
+                    }
+                    @if(item.title === 'Lunch') {
+
+                        <li class="nav-item">
+                            <a class="nav-link rounded-pill text-white" data-bs-toggle="pill" href="#tab-2">{{item.title}}</a>
+                        </li>
+                    }
+                    @if(item.title === 'Dinner'){
+
+                        <li class="nav-item">
+                            <a class="nav-link rounded-pill text-white" data-bs-toggle="pill" href="#tab-3">{{item.title}}</a>
+                        </li>
+                    }
+                }
+            </ul>
+
+            <div class="tab-content">
+
+                <div id="tab-1" class="tab-pane fade show p-0 active">
+                    <div class="row g-0">
+                        @for (item of menuItem1; track item) {
+                            @if (item.delay === '0.1s') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if(item.delay === '0.2s'){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if(item.delay === '0.3s'){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if(item.delay === '0.4s'){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if (item.delay === '0.5s') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if (item.delay === '0.6s') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+                            @if(item.delay === '0.7s'){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if (item.delay === '0.8s') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6 wow fadeIn" [attr.data-wow-delay]="item.delay">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                    </div>
+                </div>
+
+
+
+
+
+
+                <div id="tab-2" class="tab-pane fade p-0">
+                    <div class="row g-0">
+                        @for (item of menuItem2; track item) {
+
+                            @if (item.img === 'img/menu-2.jpg') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+                            @if(item.img === 'img/menu-3.jpg'){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+                            @if(item.img === 'img/menu-4.jpg' ){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if (item.img === 'img/menu-5.jpg') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if(item.img ==='img/menu-6.jpg'){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if(item.img === 'img/menu-7.jpg'){
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            BBQ Chicken</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if (item.img === 'img/menu-8.jpg') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+
+                            @if (item.img === 'img/menu-1.jpg') {
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="position-relative">
+                                        <img class="img-fluid" [src]="item.img" alt="">
+                                        <div
+                                            class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                            {{item.title}}</div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                    </div>
+                </div>
+
+                <!-- <div id="tab-3" class="tab-pane fade p-0">
+                    <div class="row g-0">
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-3.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-4.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-pwarning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-5.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-pwarning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-6.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-7.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-8.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-1.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/menu-2.jpg" alt="">
+                                <div
+                                    class="position-absolute bottom-0 end-0 mb-4 me-4 py-1 px-3 bg-dark rounded-pill text-warning">
+                                    BBQ Chicken</div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </div>

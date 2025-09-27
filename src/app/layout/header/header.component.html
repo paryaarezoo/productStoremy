@@ -1,0 +1,108 @@
+<div class="container-fluid bg-dark px-0 shadow-sm">
+  <div class="row gx-0">
+    <!-- Logo -->
+    <div class="col-lg-3 bg-warning d-none d-lg-flex align-items-center justify-content-center">
+      <a [routerLink]="logo.link" class="d-flex align-items-center text-decoration-none logo-box p-3">
+        <div class="bg-white rounded-circle d-flex align-items-center justify-content-center me-2"
+          style="width:60px; height:60px;">
+          <i class="fa {{logo.icon}} text-warning fs-3"></i>
+        </div>
+        <h1 class="m-0 text-white text-uppercase fw-bold display-6">{{logo.title}}</h1>
+      </a>
+    </div>
+
+    <!-- Navbar & Info -->
+    <div class="col-lg-9">
+      <!-- Topbar -->
+      <div class="row gx-0 d-none d-lg-flex bg-dark small text-light border-bottom border-secondary">
+        <div class="col-6 px-4 text-start">
+          <div class="d-inline-flex align-items-center py-2">
+            <i class="fa fa-envelope textwarningy me-2 text-warning"></i>
+            <span>{{contact.email}}</span>
+          </div>
+        </div>
+        <div class="col-6 px-4 text-end">
+          <div class="d-inline-flex align-items-center py-2">
+            <i class="fa fa-phone-alt text-warning me-2"></i>
+            <span>{{contact.phone}}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-dark py-3 px-4 px-lg-5" style="background: #111;">
+        <!-- Mobile Logo -->
+        <a [routerLink]="mobile.link" class="navbar-brand d-block d-lg-none d-flex align-items-center">
+          <div class="bg-warning rounded-circle d-flex align-items-center justify-content-center me-2"
+            style="width:50px; height:50px;">
+            <i class="fa {{mobile.logo}} text-white fs-5"></i>
+          </div>
+          <h1 class="m-0 text-warning text-uppercase fw-bold">{{logo.title}}</h1>
+        </a>
+
+        <!-- Toggler -->
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+          <div class="navbar-nav me-auto py-0">
+            @if(navItems){
+            @for(item of navItems; track item.label){
+            <a [routerLink]="item.link" class="nav-item nav-link">{{item.label}}</a>
+            @if(item.label === "Pages"){
+            <div class="nav-item dropdown">
+              <a [routerLink]="item.link" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">{{item.label}}</a>
+              <div class="dropdown-menu border-0 rounded-0 shadow">
+                @for(itemChild of item.children; track itemChild.label){
+                <a [routerLink]="itemChild.link" class="dropdown-item">{{itemChild.label}}</a>
+                }
+              </div>
+            </div>
+            }
+            }
+
+            }
+            <!-- class="nav-item nav-link active text-warning">Home</a>
+            <a href="about.html" class="nav-item nav-link">About</a>
+            <a href="menu.html" class="nav-item nav-link">Menu</a>
+            <a href="team.html" class="nav-item nav-link">Chefs</a> -->
+            <!-- <div class="nav-item dropdown">
+              <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+              <div class="dropdown-menu border-0 rounded-0 shadow">
+                <a href="feature.html" class="dropdown-item">Features</a>
+                <a href="blog.html" class="dropdown-item">Blog Post</a>
+                <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                <a href="404.html" class="dropdown-item">404 Error</a>
+              </div>
+            </div> -->
+            <!-- <a href="contact.html" class="nav-item nav-link">Contact</a> -->
+          </div>
+
+          <!-- Social -->
+          <div class="d-none d-lg-flex align-items-center">
+
+            @if (socials) {
+            @for (social of socials; track social.icon) {
+              <a class="btn btn-outline-warning btn-sm rounded-circle ms-2" [routerLink]="social.link">
+              <i class="fab {{social.icon}}"></i>
+            </a>
+            }
+          }
+            <!-- <a class="btn btn-outline-warning btn-sm rounded-circle ms-2" href="">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a class="btn btn-outline-warning btn-sm rounded-circle ms-2" href="">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a class="btn btn-outline-warning btn-sm rounded-circle ms-2" href="">
+              <i class="fab fa-linkedin-in"></i>
+            </a> -->
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+</div>
